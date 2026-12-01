@@ -1,0 +1,1 @@
+from .CUT2_attn_shift_segment_pwenc.model import Model as CUT2_attn_shift_segment_pwenc

@@ -1,0 +1,10 @@
+shhs:
+  data_dir: /path/to/shhs1_nofilter_EEG_raw_norm_nfft129
+  cache_dir: caches/shhs/spec
+edfx78:
+  data_dir: /path/to/pyco-edfx
+  cache_dir: caches/edfx78/spec
+edfx20:
+  data_dir: /path/to/pyco-edfx
+  cache_dir: caches/edfx20/spec
+log_dir: logs
